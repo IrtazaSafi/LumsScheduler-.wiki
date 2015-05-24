@@ -2,6 +2,10 @@
 Link to pivotal tracker: https://www.pivotaltracker.com/n/projects/1298516
 Link to CodeClimate: https://codeclimate.com/github/IrtazaSafi/LumsScheduler-
 
+Link to CustomerExitVideo https://www.dropbox.com/sh/nwddt0vp9wx9h4w/AABVx4Up5LlQnHc055d83ZOpa?dl=0​
+
+
+
 
 
 ***
